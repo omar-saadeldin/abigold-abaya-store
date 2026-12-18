@@ -1,0 +1,1620 @@
+{
+ "source": "ABIGOLD",
+ "looks": [
+  {
+   "name": "وردي ناعم",
+   "description": "",
+   "image": "assets/abg-look-1.webp",
+   "products": [
+    "abaya-pink-pearl",
+    "tarha-pink",
+    "pins-pearl"
+   ],
+   "pins": [
+    [
+     52,
+     55
+    ],
+    [
+     48,
+     9
+    ],
+    [
+     54,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "أبيض دانتيل",
+   "description": "",
+   "image": "assets/abg-look-2.webp",
+   "products": [
+    "abaya-white-lace",
+    "tarha-ivory",
+    "bonnet-black",
+    "pins-pearl",
+    "tarha-nude"
+   ],
+   "pins": [
+    [
+     54,
+     55
+    ],
+    [
+     49,
+     9
+    ],
+    [
+     50,
+     6
+    ],
+    [
+     55,
+     13
+    ],
+    [
+     37,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "زيتي مطرز",
+   "description": "",
+   "image": "assets/abg-look-3.webp",
+   "products": [
+    "abaya-sage-embroidered",
+    "tarha-sage",
+    "pins-pearl"
+   ],
+   "pins": [
+    [
+     50,
+     55
+    ],
+    [
+     49,
+     9
+    ],
+    [
+     55,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "أزرق سماوي",
+   "description": "",
+   "image": "assets/abg-look-4.webp",
+   "products": [
+    "abaya-blue-bell",
+    "tarha-black",
+    "pins-pearl"
+   ],
+   "pins": [
+    [
+     50,
+     55
+    ],
+    [
+     51,
+     9
+    ],
+    [
+     58,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "فوشيا",
+   "description": "",
+   "image": "assets/abg-look-5.webp",
+   "products": [
+    "abaya-fuchsia",
+    "tarha-burgundy",
+    "pins-pearl"
+   ],
+   "pins": [
+    [
+     46,
+     55
+    ],
+    [
+     46,
+     9
+    ],
+    [
+     53,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "موف هادي",
+   "description": "",
+   "image": "assets/abg-look-6.webp",
+   "products": [
+    "abaya-mauve",
+    "tarha-rose",
+    "pins-pearl"
+   ],
+   "pins": [
+    [
+     56,
+     55
+    ],
+    [
+     59,
+     9
+    ],
+    [
+     64,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "موكا",
+   "description": "",
+   "image": "assets/abg-look-7.webp",
+   "products": [
+    "abaya-mocha-embroidered",
+    "tarha-beige",
+    "bonnet-black",
+    "pins-pearl",
+    "tarha-nude"
+   ],
+   "pins": [
+    [
+     42,
+     55
+    ],
+    [
+     42,
+     9
+    ],
+    [
+     43,
+     6
+    ],
+    [
+     46,
+     13
+    ],
+    [
+     30,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "مقلّم",
+   "description": "",
+   "image": "assets/abg-look-8.webp",
+   "products": [
+    "abaya-striped",
+    "tarha-navy",
+    "bonnet-black",
+    "pins-pearl",
+    "tarha-black"
+   ],
+   "pins": [
+    [
+     43,
+     55
+    ],
+    [
+     48,
+     9
+    ],
+    [
+     48,
+     6
+    ],
+    [
+     54,
+     13
+    ],
+    [
+     39,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "الأسود الكلاسيك",
+   "description": "",
+   "image": "assets/abg-look-9.webp",
+   "products": [
+    "abaya-black-classic",
+    "tarha-black",
+    "bonnet-black",
+    "pins-pearl",
+    "niqab-black"
+   ],
+   "pins": [
+    [
+     51,
+     55
+    ],
+    [
+     53,
+     9
+    ],
+    [
+     52,
+     6
+    ],
+    [
+     60,
+     13
+    ],
+    [
+     53,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "كحلي مطرز",
+   "description": "",
+   "image": "assets/abg-look-10.webp",
+   "products": [
+    "abaya-navy-embroidered",
+    "tarha-navy",
+    "bonnet-black",
+    "pins-pearl",
+    "tarha-grey"
+   ],
+   "pins": [
+    [
+     48,
+     55
+    ],
+    [
+     55,
+     9
+    ],
+    [
+     55,
+     6
+    ],
+    [
+     62,
+     13
+    ],
+    [
+     47,
+     30
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "abaya-pink-pearl",
+   "name": "عباية وردي مفتوحة بلؤلؤ",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 85,
+   "image": "assets/abg-abaya-pink-pearl.webp",
+   "colors": [
+    "عباية وردي مفتوحة بلؤلؤ"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000000,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000001,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000002,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000003,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000004,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-white-lace",
+   "name": "عباية بيضاء بأكمام دانتيل",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 90,
+   "image": "assets/abg-abaya-white-lace.webp",
+   "colors": [
+    "عباية بيضاء بأكمام دانتيل"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000005,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000006,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000007,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000008,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000009,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-sage-embroidered",
+   "name": "عباية زيتي مطرزة",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 88,
+   "image": "assets/abg-abaya-sage-embroidered.webp",
+   "colors": [
+    "عباية زيتي مطرزة"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000010,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000011,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000012,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000013,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000014,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-blue-bell",
+   "name": "عباية أزرق بأكمام واسعة",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 78,
+   "image": "assets/abg-abaya-blue-bell.webp",
+   "colors": [
+    "عباية أزرق بأكمام واسعة"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000015,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000016,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000017,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000018,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000019,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-fuchsia",
+   "name": "عباية فوشيا بتطريز",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 82,
+   "image": "assets/abg-abaya-fuchsia.webp",
+   "colors": [
+    "عباية فوشيا بتطريز"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000020,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000021,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000022,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000023,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000024,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-mauve",
+   "name": "عباية موف كلاسيك",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 70,
+   "image": "assets/abg-abaya-mauve.webp",
+   "colors": [
+    "عباية موف كلاسيك"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000025,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000026,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000027,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000028,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000029,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-mocha-embroidered",
+   "name": "عباية موكا بتطريز الأكمام",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 80,
+   "image": "assets/abg-abaya-mocha-embroidered.webp",
+   "colors": [
+    "عباية موكا بتطريز الأكمام"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000030,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000031,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000032,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000033,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000034,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-striped",
+   "name": "عباية مقلمة كحلي ووردي",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 86,
+   "image": "assets/abg-abaya-striped.webp",
+   "colors": [
+    "عباية مقلمة كحلي ووردي"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000035,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000036,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000037,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000038,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000039,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-black-classic",
+   "name": "عباية سوداء كلاسيك",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 65,
+   "image": "assets/abg-abaya-black-classic.webp",
+   "colors": [
+    "عباية سوداء كلاسيك"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000040,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000041,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000042,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000043,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000044,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-navy-embroidered",
+   "name": "عباية كحلي مطرزة الأكمام",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 92,
+   "image": "assets/abg-abaya-navy-embroidered.webp",
+   "colors": [
+    "عباية كحلي مطرزة الأكمام"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000045,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000046,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000047,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000048,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000049,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-grey-black-embroidery",
+   "name": "عباية رمادي بتطريز أسود",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 95,
+   "image": "assets/abg-abaya-grey-black-embroidery.webp",
+   "colors": [
+    "عباية رمادي بتطريز أسود"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000050,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000051,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000052,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000053,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000054,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abaya-rose-brown",
+   "name": "عباية روز بني فضفاضة",
+   "category": "clothing",
+   "onRail": true,
+   "type": "عباية",
+   "price": 75,
+   "image": "assets/abg-abaya-rose-brown.webp",
+   "colors": [
+    "عباية روز بني فضفاضة"
+   ],
+   "sizes": [
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "stock": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "variants": [
+    {
+     "id": 870000055,
+     "a": true,
+     "o": [
+      "52"
+     ]
+    },
+    {
+     "id": 870000056,
+     "a": true,
+     "o": [
+      "54"
+     ]
+    },
+    {
+     "id": 870000057,
+     "a": true,
+     "o": [
+      "56"
+     ]
+    },
+    {
+     "id": 870000058,
+     "a": true,
+     "o": [
+      "58"
+     ]
+    },
+    {
+     "id": 870000059,
+     "a": true,
+     "o": [
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-black",
+   "name": "طرحة شيفون أسود",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-black.webp",
+   "colors": [
+    "طرحة شيفون أسود"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000000,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-ivory",
+   "name": "طرحة شيفون عاجي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-ivory.webp",
+   "colors": [
+    "طرحة شيفون عاجي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000001,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-nude",
+   "name": "طرحة شيفون نود",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-nude.webp",
+   "colors": [
+    "طرحة شيفون نود"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000002,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-beige",
+   "name": "طرحة شيفون بيج",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-beige.webp",
+   "colors": [
+    "طرحة شيفون بيج"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000003,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-rose",
+   "name": "طرحة شيفون وردي مطفي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-rose.webp",
+   "colors": [
+    "طرحة شيفون وردي مطفي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000004,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-pink",
+   "name": "طرحة شيفون بينك",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-pink.webp",
+   "colors": [
+    "طرحة شيفون بينك"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000005,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-mauve",
+   "name": "طرحة شيفون موف",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-mauve.webp",
+   "colors": [
+    "طرحة شيفون موف"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000006,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-lavender",
+   "name": "طرحة شيفون لافندر",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-lavender.webp",
+   "colors": [
+    "طرحة شيفون لافندر"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000007,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-babyblue",
+   "name": "طرحة شيفون أزرق بيبي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-babyblue.webp",
+   "colors": [
+    "طرحة شيفون أزرق بيبي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000008,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-navy",
+   "name": "طرحة شيفون كحلي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-navy.webp",
+   "colors": [
+    "طرحة شيفون كحلي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000009,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-emerald",
+   "name": "طرحة شيفون زمردي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-emerald.webp",
+   "colors": [
+    "طرحة شيفون زمردي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000010,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-sage",
+   "name": "طرحة شيفون زيتي فاتح",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-sage.webp",
+   "colors": [
+    "طرحة شيفون زيتي فاتح"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000011,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-burgundy",
+   "name": "طرحة شيفون عنابي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-burgundy.webp",
+   "colors": [
+    "طرحة شيفون عنابي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000012,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-grey",
+   "name": "طرحة شيفون رمادي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "طرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-grey.webp",
+   "colors": [
+    "طرحة شيفون رمادي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 840000013,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-set-pastel",
+   "name": "طقم طرح شيفون ٣ ألوان",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "خمار وطرحة",
+   "price": 30,
+   "image": "assets/abg-tarha-set-pastel.webp",
+   "colors": [
+    "طقم طرح شيفون ٣ ألوان"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 850000027,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-pink-mauve",
+   "name": "طرحتين وردي وموف",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "خمار وطرحة",
+   "price": 22,
+   "image": "assets/abg-tarha-pink-mauve.webp",
+   "colors": [
+    "طرحتين وردي وموف"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 850000028,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-taupe",
+   "name": "طرحة موكا ناعمة",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "خمار وطرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-taupe.webp",
+   "colors": [
+    "طرحة موكا ناعمة"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 850000029,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tarha-blue",
+   "name": "طرحة أزرق بيبي",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "خمار وطرحة",
+   "price": 12,
+   "image": "assets/abg-tarha-blue.webp",
+   "colors": [
+    "طرحة أزرق بيبي"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 850000030,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "niqab-black",
+   "name": "نقاب أسود طبقتين",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "خمار وطرحة",
+   "price": 9,
+   "image": "assets/abg-niqab-black.webp",
+   "colors": [
+    "نقاب أسود طبقتين"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 860000012,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonnet-black",
+   "name": "بونيه تحت الطرحة أسود",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "إكسسوار للرأس · صورة توضيحية",
+   "price": 4,
+   "image": "assets/abg-bonnet-black.webp",
+   "colors": [
+    "بونيه تحت الطرحة أسود"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 880000082,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pins-pearl",
+   "name": "طقم دبابيس لؤلؤ",
+   "category": "shoes",
+   "collection": "floating",
+   "type": "إكسسوار للرأس · صورة توضيحية",
+   "price": 6,
+   "image": "assets/abg-pins-pearl.webp",
+   "colors": [
+    "طقم دبابيس لؤلؤ"
+   ],
+   "sizes": [
+    "موحد"
+   ],
+   "stock": [
+    10
+   ],
+   "variants": [
+    {
+     "id": 880000083,
+     "a": true,
+     "o": [
+      "موحد"
+     ]
+    }
+   ]
+  }
+ ]
+}
