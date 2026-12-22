@@ -1,0 +1,182 @@
+/* ABIGOLD's white and red identity, shared by every customer page. */
+:root{--bestline-red:#c69839;--bestline-red-deep:#b5924a;--bestline-ink:#e4e0e3;--bestline-paper:#110e10;--bestline-line:#231c20}
+body{accent-color:var(--bestline-red)}
+.site-header{background:#0e0e0e!important;color:var(--bestline-ink)!important;border-bottom:1px solid var(--bestline-line)!important;box-shadow:0 5px 30px #c6983910}
+.site-header .brand{display:inline-flex!important;align-items:center;gap:10px;text-decoration:none;color:var(--bestline-ink)!important;font-weight:850;letter-spacing:.12em;white-space:nowrap}
+.site-header .bestline-mark{display:block;flex:none;width:42px;height:42px;overflow:hidden;border:1px solid #251e23;border-radius:50%;background:#0e0e0e;box-shadow:0 3px 10px #b5924a20}
+.site-header .bestline-mark img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.5)}
+.site-header .bestline-word{font-size:clamp(15px,1.35vw,21px);line-height:1;color:var(--bestline-ink)}
+.site-header nav a{color:var(--bestline-ink)!important;transition:color .2s ease,transform .2s ease}
+.site-header nav a:hover,.site-header nav a:focus-visible,.site-header nav a[aria-current=page]{color:var(--bestline-red)!important}
+.site-header #open-bag{color:var(--bestline-ink)!important;border:1px solid var(--bestline-line)!important;background:#141012!important}
+.site-header #open-bag [data-cart-count]{background:var(--bestline-red);color:#0e0e0e}
+.site-header #open-bag:hover{background:#191417!important;border-color:#c69839!important}
+@media(max-width:500px){.site-header .bestline-mark{width:33px;height:33px}.site-header .brand{gap:6px}.site-header .bestline-word{font-size:14px!important;letter-spacing:.08em}}
+/* Looks: a light showroom with red as the active colour. */
+body.lookbook-page{background:var(--bestline-paper);color:var(--bestline-ink)}
+body.lookbook-page runway-section{--rw-c-stage:#120e10!important;--rw-c-panel:#0e0e0e!important;--rw-c-text:#e3dfe2!important;--rw-c-muted:#9f8f99!important;--rw-c-line:#221c20!important;--rw-c-accent:var(--bestline-red)!important;--color-primary-button-background:var(--bestline-red)!important;--color-primary-button-text:#0e0e0e!important}
+body.lookbook-page .rw__left{background:radial-gradient(ellipse at 45% 90%,#191417 0,#120f11 45%,#110d0f 90%)!important}
+body.lookbook-page .rw__floor{background:linear-gradient(to top,#40343b14,transparent)}
+body.lookbook-page .rw__panel{background:#0e0e0e!important;border-color:var(--bestline-line)!important}
+body.lookbook-page .rw__panel-head{border-color:var(--bestline-line)}
+body.lookbook-page .rw__item{background:#110e10!important;border-color:#201a1e!important;color:var(--bestline-ink)!important;box-shadow:0 5px 19px #b5924a10}
+body.lookbook-page .rw__item:hover,body.lookbook-page .rw__item.is-hot{background:#141013!important;border-color:#c69839!important}
+body.lookbook-page .rw__media{background:#181316}
+body.lookbook-page .rw__type{color:#c69839}
+body.lookbook-page .rw__name{color:var(--bestline-ink)!important}
+body.lookbook-page .rw__price{color:var(--bestline-red-deep)!important}
+body.lookbook-page .rw__pin-dot{background:var(--bestline-red);color:#0e0e0e}
+body.lookbook-page .rw__pin-dot::before,body.lookbook-page .rw__pin-dot::after{border-color:#c69839}
+body.lookbook-page .rw__bundle{background:#0e0e0e!important;border-color:var(--bestline-line)!important}
+body.lookbook-page .rw__cta,body.lookbook-page .rw__confirm{background:var(--bestline-red)!important;color:#0e0e0e!important}
+body.lookbook-page .rw__cta:hover,body.lookbook-page .rw__confirm:hover{background:var(--bestline-red-deep)!important}
+body.lookbook-page .rw__picker{background:#120e10!important;color:var(--bestline-ink)!important;border-color:#392e35!important}
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker:not([hidden]),body.lookbook-page .rw-sheet-host .rw__picker:not([hidden]){background:#120e10!important;color:var(--bestline-ink)!important;border-color:#392e35!important}
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker .rw__pill-label,body.lookbook-page .rw-sheet-host .rw__picker .rw__pill-label{background:#0e0e0e!important;color:var(--bestline-ink)!important;border-color:#43363e!important}
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker .rw__pill input:checked+.rw__pill-label,body.lookbook-page .rw-sheet-host .rw__picker .rw__pill input:checked+.rw__pill-label{background:var(--bestline-red)!important;color:#0e0e0e!important;border-color:var(--bestline-red)!important}
+body.lookbook-page .rw__pill-label{background:#0e0e0e!important;color:var(--bestline-ink)!important;border-color:#43363e!important}
+body.lookbook-page .rw__pill input:checked+.rw__pill-label{background:var(--bestline-red)!important;color:#0e0e0e!important;border-color:var(--bestline-red)!important}
+body.lookbook-page .rw__mhead-title,body.lookbook-page .rw__panel-title{color:var(--bestline-ink)!important}
+body.lookbook-page .rw__focus-model{color:var(--bestline-red);border-color:#c69839}
+body.lookbook-page .rw__panel-head{gap:9px}
+body.lookbook-page .rw__panel-head [data-rw-pieces]{display:none}
+body.lookbook-page .rw__lb::before{background:#120e10}
+body.lookbook-page #piece-dialog.bestline-product{background:#120e10;color:var(--bestline-ink);border-color:#3d3239}
+body.lookbook-page .bestline-product-photo{background:radial-gradient(ellipse,#0e0e0e,#181316 75%)}
+body.lookbook-page .bestline-product-info label,body.lookbook-page #detail-kicker{color:var(--bestline-red-deep)}
+body.lookbook-page #detail-price{color:var(--bestline-ink)}
+body.lookbook-page #detail-size{background:#0e0e0e;color:var(--bestline-ink);border-color:#4e4048}
+body.lookbook-page #detail-add{background:var(--bestline-red)}
+body.lookbook-page #detail-stock,body.lookbook-page #detail-feedback,body.lookbook-page #detail-colour{color:#c69839}
+body.lookbook-page #detail-track button{background:#0e0e0e;border-color:#3e3239}
+body.lookbook-page #piece-dialog .detail-close{background:#0e0e0e;color:var(--bestline-ink);border-color:#42363d}
+/* Clothing Rail: keep the soft showroom, add a clear red accent. */
+body.rail-page,.rail-page .rail-shell,.rail-page #rail-detail{background:#110e10;color:var(--bestline-ink)}
+.rail-page .rail-scene{background:radial-gradient(ellipse at 50% 34%,#0e0e0e 0,#120f11 62%,#171316 100%)}
+.rail-page .site-header{background:#0e0e0e!important}
+.rail-page .rail-intro h1{color:var(--bestline-ink)}
+.rail-page .rail-progress i{background:var(--bestline-red)}
+.rail-page #rail-detail .rail-detail-image{background:radial-gradient(ellipse,#0e0e0e,#181316)}
+.rail-page #rail-detail .rail-detail-kicker,.rail-page #rail-colour-label{color:#c69839}
+.rail-page #rail-add{background:var(--bestline-red);color:#0e0e0e}
+.rail-page #rail-add:hover:not(:disabled){background:var(--bestline-red-deep)}
+.rail-page .rail-size-button[aria-pressed=true]{background:var(--bestline-red)!important;border-color:var(--bestline-red)!important}
+/* Shoes and wall retain their display motion on a light canvas. */
+.shoes-page{background:#110e10!important;color:var(--bestline-ink)!important}
+.shoes-page #shoe-collection,.wall-page #shoe-collection,.wall-page #shoe-wall{background:radial-gradient(ellipse at 55% 80%,#181416 0,#120f11 45%,#110d0f 85%)!important;color:var(--bestline-ink)!important}
+.shoes-page #shoe-collection .orbit-copy,.wall-page .shoe-wall-head,.shoes-page #shoe-collection .orbit-copy button{color:var(--bestline-ink)!important}
+.shoes-page #shoe-collection .eyebrow,.wall-page .shoe-wall-head .eyebrow{color:var(--bestline-red-deep)!important}
+.shoes-page #shoe-collection .orbit-ring,.shoes-page #shoe-collection .orbit-ring::after{border-color:#c6983955!important}
+.shoes-page #shoe-collection .shoe-orbit::before{background:radial-gradient(ellipse,#2b232878,transparent 70%)}
+.shoes-page #shoe-collection .shoe-size-caption,.shoes-page #shoe-collection .shoe-wheel-caption{color:#a797a1!important}
+.shoes-page #shoe-collection .shoe-size-buttons button{background:#0e0e0e!important;color:var(--bestline-ink)!important;border-color:#392e35!important}
+.shoes-page #shoe-collection .shoe-size-buttons button.selected{background:var(--bestline-red)!important;color:#0e0e0e!important}
+.wall-page .shoe-wall-grid .wall-shoe strong{color:var(--bestline-ink)!important}
+.wall-page .shoe-wall-grid .wall-shoe span,.wall-page .shoe-wall-head h3 small{color:var(--bestline-red-deep)!important}
+.wall-page #shoe-collection .shoe-wall-grid .wall-shoe{background:radial-gradient(ellipse at 50% 55%,#251e2268,transparent 72%)!important;color:var(--bestline-ink)!important}
+.wall-page #shoe-collection .shoe-wall-grid .wall-shoe:hover{background:radial-gradient(ellipse,#292126aa,transparent 75%)!important}
+.wall-page .shoe-wall-grid .wall-shoe::after{background:var(--bestline-red)!important}
+.wall-page .shoe-wall-actions button,.wall-page .shoe-wall-actions a{color:var(--bestline-ink)!important}
+.wall-page .wall-densities button[aria-pressed=true]{background:var(--bestline-red)!important;color:#0e0e0e!important}
+.wall-page #shoe-wall-back{border-color:#4c3e46!important}
+.wall-page .wall-search{background:#0e0e0e!important;color:var(--bestline-ink);border-color:#282125}
+.wall-page .wall-search input{color:var(--bestline-ink)}.wall-page .wall-search input::placeholder{color:#94818c}
+.shoes-page #shop-detail.shoe-mode,.shoes-page #shop-detail.shoe-mode.wall-mode{background:#120e10!important;color:var(--bestline-ink)!important}
+.shoes-page #shop-detail.shoe-mode .shop-visual{background:radial-gradient(ellipse,#0e0e0e,#181316 74%)!important}
+.shoes-page #shop-detail.shoe-mode .shop-fields .eyebrow{color:var(--bestline-red-deep)!important}
+.shoes-page #shop-detail.shoe-mode #shop-cost,.shoes-page #shop-detail.shoe-mode #shoe-modal-sizes>span{color:var(--bestline-ink)!important}
+.shoes-page #shop-detail.shoe-mode #shop-stock,.shoes-page #shop-detail.shoe-mode #shoe-angle-views>span{color:#c69839!important}
+.shoes-page #shop-detail.shoe-mode .shoe-size-buttons button{background:#0e0e0e!important;color:var(--bestline-ink)!important;border-color:#44373f!important}
+.shoes-page #shop-detail.shoe-mode .shoe-size-buttons button.selected{background:var(--bestline-red)!important;color:#0e0e0e!important;border-color:var(--bestline-red)!important}
+.shoes-page #shop-detail.shoe-mode #shop-add{background:var(--bestline-red)!important;color:#0e0e0e!important}
+.shoes-page #shop-detail.shoe-mode #shop-zoom{background:#0e0e0e;color:var(--bestline-ink);border-color:#40343b}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close::before{color:var(--bestline-ink)!important}
+.shoes-page #shop-detail.shoe-mode #shoe-angle-views>strong,.shoes-page #shop-detail.shoe-mode #shoe-product-progress{color:var(--bestline-ink)!important}
+/* The bag keeps the same identity whichever page it opens from. */
+#bag-dialog,.shoes-page #bag-dialog,.rail-page #bag-dialog{background:#110e10!important;color:var(--bestline-ink)!important;border-color:#2c2429!important}
+#bag-dialog .bag-heading h2,#bag-dialog .bag-product,#bag-dialog .bag-heading button,#bag-dialog #bag-edit,#bag-dialog .bag-row-quantity button{color:var(--bestline-ink)!important}
+#bag-dialog .bag-note,#bag-dialog .bag-product-copy small,#bag-dialog #bag-confirm>p{color:#9d8d97!important}
+#bag-dialog .bag-row{border-color:#272024!important}
+#bag-dialog .bag-row-quantity{border-color:#473a42!important}
+#bag-dialog .bag-row-quantity button{background:#141013!important}
+#bag-dialog #bag-confirm-summary{background:#131012;border-color:#272024}
+#bag-continue,#bag-whatsapp{background:var(--bestline-red);color:#0e0e0e}
+#bag-continue:hover,#bag-whatsapp:hover{background:var(--bestline-red-deep)}
+/* The red identity runs through the entire navigation, with white controls. */
+.site-header,.rail-page .site-header{background:var(--bestline-red)!important;color:#0e0e0e!important;border-bottom-color:#b5924a!important;box-shadow:0 8px 24px #b5924a30}
+.site-header .brand,.rail-page .site-header .brand,.site-header .bestline-word,.site-header nav a,.rail-page .site-header nav a{color:#0e0e0e!important}
+.site-header nav a:hover,.site-header nav a:focus-visible,.site-header nav a[aria-current=page],.rail-page .site-header nav a[aria-current=page]{color:#0e0e0e!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.site-header #open-bag,.rail-page .site-header #open-bag{color:#0e0e0e!important;border-color:#0e0e0e8c!important;background:#0e0e0e17!important}
+.site-header #open-bag:hover{background:#0e0e0e36!important}
+.site-header #open-bag [data-cart-count]{background:#0e0e0e;color:var(--bestline-red)}
+.site-header .bestline-mark{border-color:#0e0e0ebb;box-shadow:0 3px 12px #b5924a40}
+.site-header .bestline-lang{border:1px solid #0e0e0e90;border-radius:15px;padding:8px 12px;min-width:49px;min-height:40px;background:#0e0e0e17;color:#0e0e0e;font:700 13px/1 inherit;cursor:pointer;transition:transform .22s,background .22s,box-shadow .22s}
+.site-header .bestline-lang:hover,.site-header .bestline-lang:focus-visible{transform:translateY(-3px);background:#0e0e0e;color:var(--bestline-red);box-shadow:0 8px 18px #a68d5938}
+.rail-page .site-header{grid-template-columns:auto minmax(0,1fr) clamp(150px,14vw,220px) auto auto}
+@media(max-width:900px){.rail-page .site-header{grid-template-columns:minmax(0,1fr) auto auto}.rail-page .site-header .bestline-lang{grid-column:2;grid-row:1}.rail-page .site-header #open-bag{grid-column:3;grid-row:1}}
+/* Item controls share the same raised, rounded rectangle on cards and detail pages. */
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker .rw__pill-label,body.lookbook-page .rw-sheet-host .rw__picker .rw__pill-label{border-radius:14px!important;min-height:46px;transition:transform .22s,background .22s,border-color .22s,box-shadow .22s}
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker .rw__pill:hover .rw__pill-label,body.lookbook-page .rw-sheet-host .rw__picker .rw__pill:hover .rw__pill-label{transform:translateY(-4px);border-color:var(--bestline-red)!important;background:#161215!important;box-shadow:0 9px 18px #c6983930}
+body.lookbook-page .rw__item[data-rw-card]>.rw__picker .rw__pill input:checked+.rw__pill-label{transform:translateY(-2px);box-shadow:0 6px 14px #c6983940}
+#piece-dialog.bestline-product #detail-size{display:none!important}
+#piece-dialog.bestline-product .bestline-size-buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:8px 0 16px}
+#piece-dialog.bestline-product .bestline-size-buttons button{min-height:49px;border:1px solid #44383f;border-radius:14px;background:#0e0e0e;color:var(--bestline-ink);font-size:15px;font-weight:700;cursor:pointer;transition:transform .22s,background .22s,border-color .22s,box-shadow .22s}
+#piece-dialog.bestline-product .bestline-size-buttons button:hover:not(:disabled),#piece-dialog.bestline-product .bestline-size-buttons button:focus-visible{transform:translateY(-4px);border-color:var(--bestline-red);background:#161215;box-shadow:0 9px 18px #c6983930}
+#piece-dialog.bestline-product .bestline-size-buttons button[aria-pressed=true]{transform:translateY(-2px);background:var(--bestline-red);color:#0e0e0e;border-color:var(--bestline-red);box-shadow:0 6px 15px #c6983940}
+#piece-dialog.bestline-product .bestline-size-buttons button:disabled{opacity:.42;cursor:not-allowed}
+body.lookbook-page .bestline-product-photo,.rail-page #rail-detail .rail-detail-image{background:transparent!important}
+#rail-detail .rail-size-button:hover:not(:disabled){background:#161215}
+.shoes-page #shoe-collection .shoe-size-buttons button:hover:not(:disabled),.shoes-page #shop-detail.shoe-mode .shoe-size-buttons button:hover:not(:disabled){transform:translateY(-4px) scale(1.045);background:#171316!important;color:var(--bestline-red-deep)!important;border-color:var(--bestline-red)!important;box-shadow:0 9px 18px #c6983930}
+.shoes-page #shop-detail.shoe-mode .shoe-size-buttons button.selected:hover{background:var(--bestline-red)!important;color:#0e0e0e!important}
+.shoes-page #shop-detail.open.shoe-mode .shop-visual>img{animation:bestline-shoe-float 3.6s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes bestline-shoe-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+.wall-page .wall-densities button[aria-pressed=true],.wall-page #shoe-collection .wall-densities button[aria-pressed=true]{background:var(--bestline-red)!important;color:#0e0e0e!important;border-color:var(--bestline-red)!important}
+.wall-page #shoe-collection #shoe-shuffle:hover,.wall-page #shoe-collection #shoe-wall-back:hover{background:var(--bestline-red)!important;border-color:var(--bestline-red)!important;color:#0e0e0e!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close,.shoes-page .shop-detail.wall-mode .shop-close{left:auto!important;right:clamp(16px,3vw,42px)!important;top:clamp(12px,2vw,28px)!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close::before{color:var(--bestline-red-deep)!important}
+/* Arabic text reads right to left while shoe dragging and model motion stay in place. */
+html.bestline-ar .site-header nav,html.bestline-ar .rail-detail-fields,html.bestline-ar .shop-fields,html.bestline-ar .bestline-product-info,html.bestline-ar #bag-dialog,html.bestline-ar .rw__panel,html.bestline-ar .rail-intro,html.bestline-ar .shoe-wall-head{direction:rtl}
+html.bestline-ar .rw__panel,html.bestline-ar .rail-detail-fields,html.bestline-ar .shop-fields,html.bestline-ar .bestline-product-info{text-align:right}
+@media(max-width:600px){.site-header .bestline-lang{min-width:43px;padding:6px 8px}.site-header .bestline-word{font-size:13px!important}}
+@media(prefers-reduced-motion:reduce){.shoes-page #shop-detail.open.shoe-mode .shop-visual>img{animation:none!important}.bestline-size-buttons button,.site-header .bestline-lang{transition:none!important}}
+
+.site-header .bestline-mark img{transform:none!important;object-fit:contain!important}
+.site-header .bestline-word{font-family:'Cardo','Crimson Text',Georgia,serif;letter-spacing:.22em}
+
+body.wall-page .site-header{grid-template-columns:auto minmax(0,1fr) clamp(150px,14vw,220px) auto auto!important}
+@media(max-width:900px){body.wall-page .site-header{grid-template-columns:auto minmax(90px,1fr) auto auto!important}
+ body.wall-page .site-header .wall-search{grid-column:2;grid-row:1}
+ body.wall-page .site-header .bestline-lang{grid-column:3;grid-row:1}
+ body.wall-page .site-header #open-bag{grid-column:4!important;grid-row:1!important}}
+.shoe-size-buttons button,#rail-sizes button,#rail-sizes label,.rw__pill{white-space:nowrap}
+.shoe-size-buttons{grid-template-columns:repeat(auto-fill,minmax(82px,max-content))!important}
+.shoe-size-buttons button{min-width:82px;padding-inline:16px!important}
+html.bestline-ar .rw__title,html.bestline-ar .atelier-head h2,html.bestline-ar .rail-title,html.bestline-ar h1,html.bestline-ar h2{font-family:'El Messiri','Abigold UI',serif}
+/* phones: one row for logo / search / language / bag, menu on the row below */
+@media(max-width:900px){
+ html body .site-header{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto auto!important;grid-template-rows:auto auto!important;height:auto!important;min-height:0!important;padding:10px 16px 6px!important;gap:8px 10px!important;align-items:center}
+ html body .site-header .brand{grid-column:1!important;grid-row:1!important;margin:0!important}
+ html body .site-header .rail-search,html body .site-header .wall-search{grid-column:2!important;grid-row:1!important;min-width:0;width:100%!important}
+ html body .site-header .bestline-lang{grid-column:3!important;grid-row:1!important;margin:0!important;width:auto!important;justify-self:end}
+ html body .site-header #open-bag{grid-column:4!important;grid-row:1!important;margin:0!important}
+ html body .site-header nav{grid-column:1/-1!important;grid-row:2!important;width:100%!important;margin:0!important;justify-content:flex-start!important;overflow-x:auto}
+}
+@media(max-width:480px){html body.rail-page .site-header .bestline-word,html body.wall-page .site-header .bestline-word{display:none}}
+/* ABIGOLD dark: black and deep tones, gold accents, a soft warm light behind the models */
+html body .site-header{background:#0e0c0f!important;color:#efe6dc!important;border-bottom:1px solid #2b2420!important;box-shadow:0 6px 30px #00000066!important}
+html body .site-header .bestline-word,html body .site-header nav a{color:#efe6dc!important}
+html body .site-header nav a:hover,html body .site-header nav a[aria-current=page]{color:#d4b06a!important}
+html body .site-header #open-bag,html body .site-header .bestline-lang{background:#1a1619!important;border:1px solid #3a302a!important;color:#efe6dc!important}
+html body .site-header #open-bag [data-cart-count]{background:#c9a35a!important;color:#120f10!important}
+html body .site-header .bestline-mark{border-color:#5a4a32!important;background:#0e0c0f!important}
+html body .site-header input{background:#1a1619!important;color:#efe6dc!important;border-color:#3a302a!important}
+body.lookbook-page .rw__left{background:radial-gradient(ellipse 70% 60% at 50% 78%,#3b302b 0,#221b1d 45%,#100d10 85%)!important}
+body.lookbook-page .rw__sub,body.lookbook-page .rw__intro p{color:#b9ab9f!important}
+body.shoes-page,body.shoes-page main,body.rail-page{background:#100d10!important}
+body.shoes-page .atelier,body.shoes-page main>section{background:radial-gradient(ellipse 65% 60% at 62% 55%,#2e2522 0,#191416 50%,#100d10 90%)!important}
+html body.rail-page .site-header{background:#0e0c0f!important;color:#efe6dc!important;border-bottom:1px solid #2b2420!important}
+html body.rail-page .site-header nav a[aria-current="page"]{color:#d4b06a!important}
+html body header.site-header nav a:nth-child(n){color:#efe6dc!important}
+html body header.site-header nav a[aria-current]:nth-child(n){color:#d4b06a!important}
+@media(max-width:900px){html body header.site-header nav a[aria-current]:nth-child(n){color:#120f10!important;background:#c9a35a!important}}
+html body header.site-header #open-bag:nth-child(n),html body header.site-header #open-bag svg{color:#efe6dc!important;stroke:#efe6dc}

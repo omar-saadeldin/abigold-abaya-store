@@ -1,0 +1,23 @@
+@font-face{font-family:'Tajawal';src:url('tajawal-arabic-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'Tajawal';src:url('tajawal-arabic-500-normal.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'Tajawal';src:url('tajawal-arabic-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'Tajawal';src:url('tajawal-arabic-800-normal.woff2') format('woff2');font-weight:800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'El Messiri';src:url('el-messiri-arabic-500-normal.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'El Messiri';src:url('el-messiri-arabic-600-normal.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}@font-face{font-family:'El Messiri';src:url('el-messiri-arabic-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+/* ABIGOLD UI type: a locally bundled face, so phone and laptop match. */
+@font-face{font-family:Abigold UI;src:url('bestline-ui-400.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Abigold UI;src:url('bestline-ui-500.woff2') format('woff2');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:Abigold UI;src:url('bestline-ui-700.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
+:root{--bestline-ui:'Abigold UI','Tajawal',Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-body--family:var(--bestline-ui)}
+html,body{font-family:var(--bestline-ui);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,input,select,textarea{font-family:var(--bestline-ui)}
+.site-header nav,.site-header button,.atelier button,.atelier a,.clothing-atelier button,.shop-detail button,.shop-detail select,#bag-dialog button,.rw__cta,.rw__confirm,.rw__add,.rw__pill,.rw__picker button,.collection-item button,.motion-menu a{font-family:var(--bestline-ui);font-weight:500;letter-spacing:.005em}
+.site-header nav{font-size:14px;letter-spacing:.005em}
+.eyebrow,.collection-kicker,.rw__type,.rw__opt-name,.rw__hint,.rw__panel-label,.shoe-size-caption,#shoe-modal-sizes>span,#shoe-angle-views>strong,#shoe-angle-views>span,#shoe-product-progress,.shoe-wheel-caption{font-family:var(--bestline-ui);font-weight:700;letter-spacing:.18em;line-height:1.35}
+#shoe-angle-views>span,#shoe-product-progress{font-weight:500;letter-spacing:.16em}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-fields h2{font-family:var(--bestline-ui);font-weight:400;letter-spacing:-.04em}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-cost{font-family:var(--bestline-ui);font-weight:400;letter-spacing:-.025em}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shoe-size-buttons button{font-family:var(--bestline-ui);font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.015em}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-add{font-family:var(--bestline-ui);font-size:16px;font-weight:500;letter-spacing:-.015em}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close::before{font-family:var(--bestline-ui);font-weight:500;letter-spacing:.035em;text-transform:none;content:'‹  Back'}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-zoom{font-family:var(--bestline-ui);font-size:12px;font-weight:500;letter-spacing:.005em}
+.shoes-page #shop-detail.shoe-mode #shoe-angle-views>strong{font-size:11px}
+.shoes-page #shop-detail.shoe-mode #shoe-angle-views>span{font-size:10px;color:#969696}
+.shoes-page #shop-detail.shoe-mode #shoe-modal-sizes>span{font-size:11px;color:#d9d9d9}
+.wall-page .shoe-wall-grid .wall-shoe strong,.wall-page .shoe-wall-grid .wall-shoe span{font-family:var(--bestline-ui);letter-spacing:-.01em}
+@media(max-width:850px){.shoes-page #shop-detail.shoe-mode.wall-mode #shop-add{font-size:15px}.shoes-page #shop-detail.shoe-mode #shoe-angle-views>span{font-size:9px}}

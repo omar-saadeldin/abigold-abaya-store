@@ -1,0 +1,57 @@
+/* Carry the main ABIGOLD lookbook palette across Shoes and Wall Show. */
+.shoes-page{background:#e8e4e7;color:#171315}
+.shoes-page #shoe-collection,.wall-page #shoe-collection,.wall-page #shoe-wall{background:radial-gradient(ellipse at 42% 88%,#a68d59 0%,#a68d59 39%,#e8e4e7 76%)!important;color:#171315}
+.shoes-page #shoe-collection .eyebrow,.wall-page .shoe-wall-head .eyebrow{color:#483a42}
+.shoes-page #shoe-collection .orbit-copy,.wall-page .shoe-wall-head{color:#161214}
+.shoes-page #shoe-collection .orbit-ring{border-color:#c6983955}
+.shoes-page #shoe-collection .orbit-ring::after{border-color:#c6983950}
+.shoes-page #shoe-collection .orbit-shoe img{filter:drop-shadow(0 20px 15px #ededed88)}
+.shoes-page #shoe-collection .shoe-orbit::before{content:'';position:absolute;left:36%;top:17%;width:57%;height:63%;background:radial-gradient(ellipse,#81657670 0%,#b5924a51 35%,transparent 72%);filter:blur(35px);pointer-events:none}
+.shoes-page #shoe-collection .orbit-copy button{color:#161214;border-bottom-color:#282025}
+.shoes-page #shoe-collection .orbit-copy button:hover,.shoes-page #shoe-collection .atelier-view:hover{color:#0e0e0e;background:#c69839}
+.shoes-page #shoe-collection .orbit-controls>button{background:#e3dee1;color:#171315;border-color:#a2929c}
+.shoes-page #shoe-collection .shoe-wheel-caption,.shoes-page #shoe-collection .shoe-size-caption{color:#2c2429}
+.shoes-page #shoe-collection .shoe-size-buttons button{background:#e0dbde!important;color:#191518!important;border-color:#a1919b!important}
+.shoes-page #shoe-collection .shoe-size-buttons button:hover:not(:disabled),.shoes-page #shoe-collection .shoe-size-buttons button.selected{background:#c69839!important;color:white!important;border-color:#c69839!important}
+.shoes-page #shoe-collection .shoe-size-buttons button:disabled{opacity:.55}
+.shoes-page #shoe-collection .atelier-view{border-color:#c69839;color:#0e0e0e}
+.wall-page .shoe-wall-grid .wall-shoe strong{color:#0e0e0e}
+.wall-page .shoe-wall-grid .wall-shoe span,.wall-page .shoe-wall-head h3 small{color:#2c2429}
+.wall-page .shoe-wall-grid .wall-shoe::after{background:#282125;box-shadow:0 5px 9px #ededed66}
+.wall-page #shoe-collection .shoe-wall-grid .wall-shoe{background:radial-gradient(ellipse at 50% 45%,#56434e4f 0%,#a08f9923 48%,transparent 70%)!important;color:#0e0e0e!important}
+.wall-page #shoe-collection .shoe-wall-grid .wall-shoe:hover,.wall-page #shoe-collection .shoe-wall-grid .wall-shoe:focus-visible{background:radial-gradient(ellipse at 50% 45%,#2d232966 0%,#a08f9930 48%,transparent 70%)!important;color:#0e0e0e!important}
+.wall-page .shoe-wall-grid .wall-shoe img{filter:drop-shadow(0 13px 9px #ededed88)}
+.wall-page .shoe-wall-actions button,.wall-page .shoe-wall-actions a{color:#171315!important}
+.wall-page .wall-densities button[aria-pressed=true]{color:#0e0e0e!important;opacity:1;background:#c69839!important}
+.wall-page #shoe-wall-back{border-color:#846778!important}
+.wall-page #shoe-wall-back:hover,.wall-page #shoe-shuffle:hover{background:#c69839!important;color:#0e0e0e!important}
+.shoes-page #shop-detail.shoe-mode,.shoes-page #shop-detail.shoe-mode.wall-mode{background:radial-gradient(ellipse at 38% 80%,#a68d59 0%,#a68d59 42%,#e8e4e7 82%)!important;color:#161215!important}
+.shoes-page #shop-detail.shoe-mode .shop-visual{background:radial-gradient(ellipse at 48% 42%,#7c627255 0%,transparent 62%)}
+.shoes-page #shop-detail.shoe-mode .shop-visual>img{filter:drop-shadow(0 24px 16px #ededed99)!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close{background:transparent!important;color:#0e0e0e!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shop-close::before{color:#161214!important}
+.shoes-page #shop-detail.shoe-mode .shop-fields .eyebrow{color:#3f333a}
+.shoes-page #shop-detail.shoe-mode #shop-cost{color:#0e0e0e}
+.shoes-page #shop-detail.shoe-mode #shop-stock{color:#3a2f36!important}
+.shoes-page #shop-detail.shoe-mode #shoe-modal-sizes>span,#shoe-angle-views>strong{color:#191417!important}
+.shoes-page #shop-detail.shoe-mode #shoe-angle-views>span,.shoes-page #shop-detail.shoe-mode #shoe-product-progress{color:#392f35!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shoe-size-buttons button,.shoes-page #shop-detail.shoe-mode .shoe-size-buttons button{background:#e0dbde!important;color:#181316!important;border-color:#8d7985!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shoe-size-buttons button:hover:not(:disabled),.shoes-page #shop-detail.shoe-mode.wall-mode .shoe-size-buttons button:focus-visible{background:#b5924a!important;color:#0e0e0e!important;border-color:#40343b!important}
+.shoes-page #shop-detail.shoe-mode.wall-mode .shoe-size-buttons button.selected{background:#c69839!important;color:white!important;border-color:#2d252a!important;box-shadow:inset 0 -3px #1c171a}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-add{background:#c69839;color:white}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-add:hover:not(:disabled){background:#c69839;box-shadow:0 9px 0 -5px #392e35,0 12px 20px #ededed77}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shop-add:disabled{background:#a99ba3;color:#221c20}
+.shoes-page #shop-detail.shoe-mode #shop-zoom{background:#e0dbde;color:#171315;border-color:#7f6374}
+.shoes-page #shop-detail.shoe-mode #shop-zoom:hover{background:#c69839;color:#0e0e0e}
+#shoe-angle-views .shoe-angle-track button,.shoes-page #shop-detail.shoe-mode #shoe-modal-gallery button{background:#e0dadd!important;border-color:#a1919b!important}
+#shoe-angle-views .shoe-angle-track button.selected,.shoes-page #shop-detail.shoe-mode #shoe-modal-gallery button.selected{border-color:#483a42!important;box-shadow:inset 0 -2px #c69839}
+.shoes-page #shop-detail.shoe-mode.wall-mode #shoe-modal-gallery{border-top-color:#8f7c87}
+#shoe-product-progress i{background:#a898a2}
+#shoe-product-progress b{background:#231d21}
+.shoes-page #shoe-zoom-dialog{background:#a68d59;color:#0e0e0e}
+.shoes-page #shoe-zoom-close{background:#c69839;color:#0e0e0e}
+.shoes-page #bag-dialog{background:#e4e0e3;color:#0e0e0e;border:1px solid #c69839}
+.shoes-page #bag-dialog .bag-note{color:#2a2227}
+.shoes-page #bag-dialog button{color:inherit}
+.shoes-page #bag-dialog #export-bag{background:#c69839;color:#0e0e0e}
+@media(max-width:850px){.shoes-page #shoe-collection .shoe-orbit::before{left:7%;top:27%;width:92%;height:50%}}
